@@ -1,0 +1,55 @@
+Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
+
+h2. Event Hooks (callback name)
+
+h3. Events
+
+ * <code>initialized.movingBoxes</code> (<code>initialized</code>)
+Triggered when MovingBoxes has completed its initialization. It may occur before all animation has completed (hash tag updating).
+ * <code>initChange.movingBoxes</code> (<code>initChange</code>)
+Triggered immediately after the script is called to change the panels. No checks have been done at this point. An additional variable of the targeted panel number is available - see the examples below.
+ * <code>beforeAnimation.movingBoxes</code> (<code>beforeAnimation</code>)
+Triggered before the movingBoxes panels animate. An additional variable of the targeted panel number is available - see the examples below.
+ * <code>completed.movingBoxes</code> (<code>completed</code>)
+Triggered after the panels have completed their animations (sliding and resizing).
+
+h3. Binding to events
+
+```javascript
+$('.slider').bind('initChange.movingBoxes beforeAnimation.movingBoxes completed.movingBoxes',function(e, slider, tar){
+  var txt = 'MovingBoxes with ID #' + slider.$el[0].id + ' has just triggered ' + e.type +
+    ' is now on panel #' + slider.curPanel + ', and the targeted panel is ' + tar;
+  alert( txt );
+});
+```
+
+h3. Using a callback function (added to the MovingBoxes initialization options):
+
+```javascript
+$('.slider').movingBoxes({
+  initChange      : function(e, slider, tar){
+    alert( 'MovingBoxes was called to change panels, the targeted panel is #' + tar );
+  },
+  beforeAnimation : function(e, slider, tar){
+    alert( 'You are about to switch from panel #' + slider.curPanel + ' to panel #' + tar);
+  },
+  completed       : function(e, slider, tar){
+    alert( 'Now on panel #' + tar );
+  }
+})
+```
+
+h2. Callback/Event Arguments (assuming you used slider as the variable name inside the function <code>function(slider){}</code>)
+
+* <code>slider.curPanel</code>
+Current active panel (enlarged and centered). Standard based index (e.g. first panel is number 1, second is number 2). This value is not updated with the targeted panel until the <code>completed</code> event is called.
+* <code>slider.totalPanels</code>
+Number of panels inside that slider.
+* <code>slider.$el</code>
+jQuery object of the entire movingBoxes slider - this is the movingBoxes target when the script was initialized.
+* <code>slider.$panels</code>
+jQuery object of all of the panels. To target the current panel, use <code>slider.$panels.eq( slider.curPanel - 1 )</code>.
+* <code>slider.options.{name}</code>
+Access any of the options this way. Do not try to set any of the options in this manner because it may break the movingBoxes slider.
+
+Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
