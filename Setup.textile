@@ -1,4 +1,4 @@
-Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Methods":https://github.com/chriscoyier/MovingBoxes/wiki/Methods | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
+Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
 
 h2. Default Options
 
@@ -101,4 +101,4 @@ h2. Example HTML
 </ul>
 ```
 
-Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Methods":https://github.com/chriscoyier/MovingBoxes/wiki/Methods | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
+Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
