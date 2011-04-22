@@ -39,7 +39,9 @@ $('.slider').movingBoxes({
 })
 ```
 
-h2. Callback/Event Arguments (assuming you used slider as the variable name inside the function <code>function(slider){}</code>)
+h2. Callback/Event Arguments 
+
+(assuming you used slider as the variable name inside the function <code>function(e, slider, tar){}</code>)
 
 * <code>slider.curPanel</code>
 Current active panel (enlarged and centered). Standard based index (e.g. first panel is number 1, second is number 2). This value is not updated with the targeted panel until the <code>completed</code> event is called.
