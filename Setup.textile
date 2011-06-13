@@ -9,7 +9,6 @@ $('.slider').movingBoxes({
   width        : 800,       // overall width of movingBoxes (not including navigation arrows)
   panelWidth   : 0.5,       // current panel width adjusted to 50% of overall width
   reducedSize  : 0.8,       // non-current panel size: 80% of panel size
-  imageRatio   : 4/3,       // Image ratio set to 4:3
   fixedHeight  : false,     // if true, slider height set to max panel height; if false, slider height will auto adjust.
 
   // Behaviour
@@ -23,7 +22,6 @@ $('.slider').movingBoxes({
   // Selectors & classes
   currentPanel : 'current', // current panel class
   tooltipClass : 'tooltip', // added to the navigation, but the title attribute is blank unless the link text-indent is negative
-  panelType    : '> div',   // selector to find the immediate ">" children "div" of the movingBoxes object
 
   // Callbacks
   initialized     : null,   // callback when MovingBoxes has completed initialization
