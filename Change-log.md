@@ -1,5 +1,8 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
+###Version 2.1.1 (6/13/2011)
+* Updated to not animate the panel when the `reducedSize` option is set to `1`. This prevents embeded video from restarting - fix for [issue #31](https://github.com/chriscoyier/MovingBoxes/issues/31).
+
 ###Version 2.1 (6/10/2011)
 * The script now prevents changing slides before it completes initialization. Fix for [issue #29](https://github.com/chriscoyier/MovingBoxes/issues/29).
 * Removed element specific resizing:
