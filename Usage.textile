@@ -8,7 +8,7 @@ Any options added inside the movingBoxes call will be ignored.
 $('#boxes')
   // divs appended here, assuming you are using the DIV layout
   .append('<div><img src="images/3.jpg" /><h2>Heading</h2><p>A very short exerpt goes here</p></div>')
-  .anythingSlider(); // update the slider - do not include options!
+  .movingBoxes(); // update the slider - do not include options!
 ```
 
 h2. Methods
