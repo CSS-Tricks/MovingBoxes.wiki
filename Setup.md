@@ -1,6 +1,6 @@
-Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
+Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
-h2. Default Options
+## Default Options
 
 ```javascript
 $('.slider').movingBoxes({
@@ -32,9 +32,9 @@ $('.slider').movingBoxes({
 });
 ```
 
-h2. Setup
+## Setup
 
-Add the following inside the <code><head></head></code>. Note: MovingBoxes requires a minimum of *jQuery 1.4.2* to work properly.
+Add the following inside the `<head></head>`. Note: MovingBoxes requires a minimum of *jQuery 1.4.2* to work properly.
 
 ```html
 <!-- Required CSS -->
@@ -58,9 +58,9 @@ $(function(){
 </script>
 ```
 
-h2. Example HTML
+## Example HTML
 
-*Using DIVs (default setting)*
+### Using DIVs
 
 ```html
 <div id="boxes">
@@ -80,7 +80,7 @@ h2. Example HTML
 </div>
 ```
 
-*Using UL/LI format (requires <code>panelType</code> option to be set to <code>"> li"</code>)*
+### Using UL/LI format
 
 ```html
 <ul id="boxes">
@@ -100,4 +100,4 @@ h2. Example HTML
 </ul>
 ```
 
-Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
+Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
