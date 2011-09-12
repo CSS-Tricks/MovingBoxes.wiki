@@ -1,6 +1,6 @@
-Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
+Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
-h2. Updating the Slider (content added or removed)
+## Updating the Slider (content added or removed)
 
 Any options added inside the movingBoxes call will be ignored.
 
@@ -11,7 +11,7 @@ $('#boxes')
   .movingBoxes(); // update the slider - do not include options!
 ```
 
-h2. Methods
+## Methods
 
 To get the MovingBoxes plugin object, use either of the following methods (they are equivalent):
 
@@ -24,7 +24,7 @@ var mb = $('.slider').getMovingBoxes();
 
 With the <code>mb</code> object you can then do any of the following:
 
-h2. Get current panel
+## Get current panel
  * Panel number uses a standard index (starts count from one)
  * Either of the following methods will give the same result:
 
@@ -36,11 +36,11 @@ var panel = mb.curPanel;
 var panel = mb.currentPanel();
 ```
 
-h2. Set current panel
+## Set current panel
  * Panel number uses a standard index (starts count from one)
  * Either of the following methods will give the same result:
 
-*External Link with callback (optional)*
+### External Link with callback (optional)
 
 ```html
 <a href="#" id="gotoPanel2">Panel 2</a>
@@ -54,6 +54,7 @@ $('#gotoPanel2').click(function(){
   });
 });
 ```
+
 ```javascript
 // or use
 $('#gotoPanel2').click(function(){
@@ -64,14 +65,14 @@ $('#gotoPanel2').click(function(){
 });
 ```
 
-*External Controls*
+### External Controls
 
 ```javascript
 $('.slider').data('movingBoxes').goForward(); // go forward one slide (if possible)
 $('.slider').data('movingBoxes').goBack();    // go back one slide (if possible)
 ```
 
-h2. Formatting Navigation Link Text
+## Formatting Navigation Link Text
 
 ```javascript
 // Example 1 - add a bullet as the navigation link
@@ -87,4 +88,4 @@ $('.slider').movingBoxes({
 })
 ```
 
-Wiki Pages: "Home":https://github.com/chriscoyier/MovingBoxes/wiki | "FAQ":https://github.com/chriscoyier/MovingBoxes/wiki/FAQ | "Setup":https://github.com/chriscoyier/MovingBoxes/wiki/Setup | "Usage":https://github.com/chriscoyier/MovingBoxes/wiki/Usage | "Events":https://github.com/chriscoyier/MovingBoxes/wiki/Events | "Change":https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log | "Credits":https://github.com/chriscoyier/MovingBoxes/wiki/Credits
+Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
