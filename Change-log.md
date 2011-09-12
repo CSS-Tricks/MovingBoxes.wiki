@@ -1,5 +1,16 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
+###Version 2.1.4 (9/11/2011)
+* Added `disabled` option
+  * This option contains the css class added to the arrows when the `wrap` option is true.
+  * When the `wrap` option is false, the slider rewinds when clicking the arrow, so it still has a function.
+
+###Version 2.1.3 (8/26/2011)
+* Fixed a problem where the `currentPanel` class was not being applied to the current panel. Fix for [issue #35](https://github.com/chriscoyier/MovingBoxes/issues/35).
+
+###Version 2.1.2 (8/22/2011)
+* Fixed a problem with the arrow buttons not working if the slider starts on any slide but the first - weird that it didn't rear it's ugly head until now... Fix for [issue #34](https://github.com/chriscoyier/MovingBoxes/issues/34).
+
 ###Version 2.1.1 (6/13/2011)
 * Updated to not animate the panel when the `reducedSize` option is set to `1`. This prevents embeded video from restarting - fix for [issue #31](https://github.com/chriscoyier/MovingBoxes/issues/31).
 
@@ -62,26 +73,32 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 	* The "tar" event variable is now available in all events (it wasn't included in the `initialized` and `completed` events before).
 	* Use it as follows:
 
-			$('#slider').bind('completed.movingBoxes', function(e, slider, tar){
-				// e.type = "completed", e.namespace = "movingBoxes"
-				// tar = target panel# which is the same as current panel (slider.curPanel) when "completed" event is called
-				alert('Now on panel #' + slider.curPanel);
-			});
+    ```javascript
+$('#slider').bind('completed.movingBoxes', function(e, slider, tar){
+  // e.type = "completed", e.namespace = "movingBoxes"
+  // tar = target panel# which is the same as current panel (slider.curPanel) when "completed" event is called
+  alert('Now on panel #' + slider.curPanel);
+});
+```
 
 	* Note that the callback names haven't changed (don't add a ".movingBoxes" to the end when adding the callback name in the initialization options.
 
-			$('#slider').movingBoxes({
-				// tar = target panel# which is the same as current panel (slider.curPanel) when "completed" event is called
-				completed : function(e, slider, tar) { alert('now on panel ' + tar); }
-			})
+    ```javascript
+$('#slider').movingBoxes({
+  // tar = target panel# which is the same as current panel (slider.curPanel) when "completed" event is called
+  completed : function(e, slider, tar) { alert('now on panel ' + tar); }
+})
+```
 
 * Added a "slider" variable to the set method callback:
 
-			// returns panel#, scrolls to 2nd panel, then runs callback function
-			// panel also contains the current slide #, but it's not accessible inside the callback
-			var panel = $('.slider').data('movingBoxes').currentPanel(2, function(slider){
-				alert('done! now on slide #' + slider.curPanel); // callback
-			});
+    ```javascript
+// returns panel#, scrolls to 2nd panel, then runs callback function
+// panel also contains the current slide #, but it's not accessible inside the callback
+var panel = $('.slider').data('movingBoxes').currentPanel(2, function(slider){
+  alert('done! now on slide #' + slider.curPanel); // callback
+});
+```
 
 * Fixed a problem in Opera where the top half of the panel would be out of view.
 
@@ -89,11 +106,13 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Fixed [issue #13](https://github.com/chriscoyier/MovingBoxes/issues/13). The page no longer scrolls to the MovingBoxes during initialization.
 * Rearranged the events & callbacks to not occur until everything has been initialized.
 * Added a callback to the set method. So you can now do this:
-	
-		// returns panel#, scrolls to 2nd panel, then runs callback function
-		var panel = $('.slider').data('movingBoxes').currentPanel(2, function(){
-		  alert('done!'); // callback
-		});
+
+    ```javascript
+// returns panel#, scrolls to 2nd panel, then runs callback function
+var panel = $('.slider').data('movingBoxes').currentPanel(2, function(){
+  alert('done!'); // callback
+});
+```
 
 ###Version 1.7 (1/29/2011)
 * Fixed [issue #8](https://github.com/chriscoyier/MovingBoxes/issues#issue/8), sliding glitch error which actually turned out to be a [jQuery error](http://bugs.jquery.com/ticket/7193) to be fixed in jQuery 1.5... but this version completely bypasses this bug by now using scrollLeft instead of left to position the panels.
