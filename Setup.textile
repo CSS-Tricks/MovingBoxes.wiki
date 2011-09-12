@@ -22,6 +22,7 @@ $('.slider').movingBoxes({
   // Selectors & classes
   currentPanel : 'current', // current panel class
   tooltipClass : 'tooltip', // added to the navigation, but the title attribute is blank unless the link text-indent is negative
+  disabled     : 'disabled',// class added to arrows that are disabled (left arrow when on first panel, right arrow on last panel)
 
   // Callbacks
   initialized     : null,   // callback when MovingBoxes has completed initialization
