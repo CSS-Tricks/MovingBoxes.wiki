@@ -8,7 +8,7 @@ Many of the concepts presented in those tutorials are the same with this slider,
 
 ## MovingBoxes for WordPress now available! (10/8/2011)
 
-Thanks to [Craftyhub](https://github.com/craftyhub) for creating a Wordpress plugin for MovingBoxes! Get [it here] (http://wordpress.org/extend/plugins/movingboxes-wp/admin/) or search for 'movingboxes' in your 'Install Plugins' page of your site admin section.
+Thanks to [Craftyhub](https://github.com/craftyhub) for creating a Wordpress plugin for MovingBoxes! Get [it here] (http://wordpress.org/extend/plugins/movingboxes-wp/) or search for 'movingboxes' in your 'Install Plugins' page of your site admin section.
 
 ## Other Slider Projects
 * [MovingBoxes](http://css-tricks.com/moving-boxes/) ([Demo](http://chriscoyier.github.com/MovingBoxes))
