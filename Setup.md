@@ -14,7 +14,7 @@ $('.slider').movingBoxes({
   // Behaviour
   speed        : 500,       // animation time in milliseconds
   hashTags     : true,      // if true, hash tags are enabled
-  wrap         : false,     // if true, the panel will "wrap" (it really rewinds/fast forwards) at the ends
+  wrap         : false,     // if true, the panel will "wrap" (now loops in v2.2, or appears as if there are infinite panels)
   buildNav     : false,     // if true, navigation links will be added
   navFormatter : null,      // function which returns the navigation text for each panel
   easing       : 'swing',   // anything other than "linear" or "swing" requires the easing plugin
