@@ -1,5 +1,17 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
+## Setting up elements that resize
+
+* MovingBoxes is setup so it only resizes the panel itself.
+* All content inside the panel that is set using a percentage, or em (for fonts) will resize with the panel. If you look in the demo.css file, you'll see that the image dimensions are set as a percentage.
+
+    ```css
+    /* panel images */
+    .mb-inside img { width: 100%; }
+    ```
+
+* Any content inside the panel that is set using an exact pixel size will not resize.
+
 ## Updating the Slider (content added or removed)
 
 Any options added inside the movingBoxes call will be ignored.
