@@ -7,18 +7,18 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
   * The plugin is still backwards compatible, so setting the `width` and `panelWidth` in the option will still override the css settings.
   * Updated the `movingboxes.css` with the following css:
 
-    ```css
-    /* Default MovingBoxes wrapper size */
-    #movingboxes {
-      width: 900px;
-      min-height: 200px;
-    }
-
-    /* Default MovingBoxes panel size */
-    #movingboxes > li {
-      width: 350px;
-    }
-    ```
+        ```css
+        /* Default MovingBoxes wrapper size */
+        #movingboxes {
+            width: 900px;
+            min-height: 200px;
+        }
+    
+        /* Default MovingBoxes panel size */
+        #movingboxes > li {
+            width: 350px;
+        }
+        ```
 
   * So, the width still **should not** be set to a percentage, e.g. `width: 100%`, because it will not update when the window resizes.
   * Here is [a demo](http://jsfiddle.net/Mottie/jMXx3/1/) of how to resize the slider on the fly.
