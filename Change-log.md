@@ -1,5 +1,34 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
+###Version 2.2.2 (1/3/2012)
+
+* Removed the `width` and `panelWidth` options.
+  * The width and panel width are now set using css
+  * The plugin is still backwards compatible, so setting the `width` and `panelWidth` in the option will still override the css settings.
+  * Updated the `movingboxes.css` with the following css:
+
+    ```css
+    /* Default MovingBoxes wrapper size */
+    #movingboxes {
+      width: 900px;
+      min-height: 200px;
+    }
+
+    /* Default MovingBoxes panel size */
+    #movingboxes > li {
+      width: 350px;
+    }
+    ```
+
+  * So, the width still **should not** be set to a percentage, e.g. `width: 100%`, because it will not update when the window resizes.
+  * Here is [a demo](http://jsfiddle.net/Mottie/jMXx3/1/) of how to resize the slider on the fly.
+  * Please note that the overall width can now be much much wider than the panel, so please **DON'T use the `wrap` option** in this case because it just doesn't look good.
+  * Fixed for [issue #49](https://github.com/chriscoyier/MovingBoxes/issues/49).
+* The `completed` callback will no longer run immediately after initialization. Fix for [issue #57](https://github.com/chriscoyier/MovingBoxes/issues/57).
+
+###Version 2.2.1 (11/10/2011)
+* Clicking on panels will now work properly. Fix for [issue #44](https://github.com/chriscoyier/MovingBoxes/issues/44).
+
 ###Version 2.2 (11/9/2011)
 * Modified `wrap` option to now behave like an infinite slider
   * When `true`, the first and last MovingBoxes panels are cloned and attached to either end of the slider.
