@@ -6,8 +6,6 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 $('.slider').movingBoxes({
   // Appearance
   startPanel   : 1,         // start with this panel
-  width        : 800,       // overall width of movingBoxes (not including navigation arrows)
-  panelWidth   : 0.5,       // current panel width adjusted to 50% of overall width
   reducedSize  : 0.8,       // non-current panel size: 80% of panel size
   fixedHeight  : false,     // if true, slider height set to max panel height; if false, slider height will auto adjust.
 
@@ -29,6 +27,11 @@ $('.slider').movingBoxes({
   initChange      : null,   // callback upon change panel initialization
   beforeAnimation : null,   // callback before any animation occurs
   completed       : null    // callback after animation completes
+
+  // deprecated - but still work to keep the plugin backwards compatible
+  // width        : 800,       // overall width of movingBoxes (not including navigation arrows)
+  // panelWidth   : 0.5,       // current panel width adjusted to 50% of overall width
+
 });
 ```
 
@@ -38,22 +41,27 @@ Add the following inside the `<head></head>`. Note: MovingBoxes requires a minim
 
 ```html
 <!-- Required CSS -->
-<link type="text/css" href="css/movingboxes.css" media="screen" charset="utf-8" rel="stylesheet"  />
+<link href="css/movingboxes.css" media="screen" charset="utf-8" rel="stylesheet">
 <!--[if lt IE 9]>
 <link type="text/css" href="css/movingboxes-ie.css" rel="stylesheet" media="screen" />
 <![endif]-->
+<style>
+/* MovingBoxes dimensions set using css in v2.2.2+ */
+#slider { width: 500px; }
+#slider li { width: 250px; }
+</style>
 
 <!-- Required script -->
-<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.5/jquery.min.js" charset="utf-8"></script>
-<script type="text/javascript" src="js/jquery.movingboxes.js" charset="utf-8"></script>
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.5/jquery.min.js" charset="utf-8"></script>
+<script src="js/jquery.movingboxes.js" charset="utf-8"></script>
 
 <!-- Optional plugins -->
-<script type="text/javascript" src="js/jquery.easing.1.2.js"></script>
+<script src="js/jquery.easing.1.2.js"></script>
 
 <!-- Required script -->
-<script type="text/javascript">
+<script>
 $(function(){
- $('#boxes').movingBoxes(); // add any non-default options here
+ $('#boxes').movingBoxes(); // add any non-default options inside here
 });
 </script>
 ```
