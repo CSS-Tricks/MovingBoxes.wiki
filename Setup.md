@@ -1,6 +1,6 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
-## Default Options
+# Default Options
 
 ```javascript
 $('.slider').movingBoxes({
@@ -35,7 +35,7 @@ $('.slider').movingBoxes({
 });
 ```
 
-## Setup
+# Setup
 
 Add the following inside the `<head></head>`. Note: MovingBoxes requires a minimum of *jQuery 1.4.2* to work properly.
 
@@ -68,7 +68,7 @@ $(function(){
 
 ## Example HTML
 
-### Using DIVs
+#### Using DIVs
 
 ```html
 <div id="boxes">
@@ -88,7 +88,7 @@ $(function(){
 </div>
 ```
 
-### Using UL/LI format
+#### Using UL/LI format
 
 ```html
 <ul id="boxes">
@@ -108,7 +108,7 @@ $(function(){
 </ul>
 ```
 
-## MovingBoxes for WordPress
+# MovingBoxes for WordPress
 
 Thanks to [Craftyhub](https://github.com/craftyhub) for creating a Wordpress plugin for MovingBoxes. Get [it here] (http://wordpress.org/extend/plugins/movingboxes-wp/) or search for 'movingboxes' in your 'Install Plugins' page of your site admin section.
 
