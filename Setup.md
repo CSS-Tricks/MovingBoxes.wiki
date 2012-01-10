@@ -28,9 +28,10 @@ $('.slider').movingBoxes({
   beforeAnimation : null,   // callback before any animation occurs
   completed       : null    // callback after animation completes
 
-  // deprecated - but still work to keep the plugin backwards compatible
+  // deprecated options - but still used to keep the plugin backwards compatible
+  // and allow resizing the overall width and panel width dynamically (i.e. on window resize)
   // width        : 800,       // overall width of movingBoxes (not including navigation arrows)
-  // panelWidth   : 0.5,       // current panel width adjusted to 50% of overall width
+  // panelWidth   : 0.5        // current panel width adjusted to 50% of overall width
 
 });
 ```
