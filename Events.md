@@ -1,8 +1,8 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
-## Event Hooks (callback name)
+# Event Hooks (callback name)
 
-### Events
+## Events
 
  * `initialized.movingBoxes` (`initialized`)
 Triggered when MovingBoxes has completed its initialization. It may occur before all animation has completed (hash tag updating).
@@ -13,7 +13,7 @@ Triggered before the movingBoxes panels animate. An additional variable of the t
  * `completed.movingBoxes` (`completed`)
 Triggered after the panels have completed their animations (sliding and resizing).
 
-### Binding to events
+## Binding to events
 
 ```javascript
 $('.slider').bind('initChange.movingBoxes beforeAnimation.movingBoxes completed.movingBoxes',function(e, slider, tar){
@@ -23,7 +23,7 @@ $('.slider').bind('initChange.movingBoxes beforeAnimation.movingBoxes completed.
 });
 ```
 
-### Using a callback function (added to the MovingBoxes initialization options):
+## Using a callback function (added to the MovingBoxes initialization options):
 
 ```javascript
 $('.slider').movingBoxes({
