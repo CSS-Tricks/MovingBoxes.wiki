@@ -11,6 +11,7 @@ $('.slider').movingBoxes({
 
   // Behaviour
   speed        : 500,       // animation time in milliseconds
+  initAnimation: true,      // if true, MovingBoxes will initialize, then animate into the starting slide (if not the first slide)
   hashTags     : true,      // if true, hash tags are enabled
   wrap         : false,     // if true, the panel will "wrap" (now loops in v2.2, or appears as if there are infinite panels)
   buildNav     : false,     // if true, navigation links will be added
