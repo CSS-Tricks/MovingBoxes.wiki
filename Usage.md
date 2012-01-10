@@ -1,6 +1,6 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
-## Setting up elements that resize
+# Setting up elements that resize
 
 * MovingBoxes is setup so it only resizes the panel itself.
 * All content inside the panel that is set using a percentage, or em (for fonts) will resize with the panel. If you look in the demo.css file, you'll see that the image dimensions are set as a percentage.
@@ -12,7 +12,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 
 * Any content inside the panel that is set using an exact pixel size will not resize.
 
-## Updating the Slider (content added or removed)
+# Updating the Slider (content added or removed)
 
 Any options added inside the movingBoxes call will be ignored.
 
@@ -23,7 +23,7 @@ $('#boxes')
   .movingBoxes(); // update the slider - do not include options!
 ```
 
-## Methods
+# Methods
 
 To get the MovingBoxes plugin object, use either of the following methods (they are equivalent):
 
@@ -52,7 +52,7 @@ var panel = mb.currentPanel();
  * Panel number uses a standard index (starts count from one)
  * Either of the following methods will give the same result:
 
-### External Link with callback (optional)
+#### External Link with callback (optional)
 
 ```html
 <a href="#" id="gotoPanel2">Panel 2</a>
@@ -77,14 +77,14 @@ $('#gotoPanel2').click(function(){
 });
 ```
 
-### External Controls
+#### External Controls
 
 ```javascript
 $('.slider').data('movingBoxes').goForward(); // go forward one slide (if possible)
 $('.slider').data('movingBoxes').goBack();    // go back one slide (if possible)
 ```
 
-## Formatting Navigation Link Text
+# Formatting Navigation Link Text
 
 ```javascript
 // Example 1 - add a bullet as the navigation link
@@ -92,7 +92,9 @@ $('.slider').movingBoxes({
   buildNav     : true,
   navFormatter : function(index, panel){ return "&#9679;"; } // bullet
 })
+```
 
+```javascript
 // Example 2 - see index.html source (function which gets nav text from span inside the panel header)
 $('.slider').movingBoxes({
   buildNav     : true,
