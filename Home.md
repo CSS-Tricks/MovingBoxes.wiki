@@ -21,7 +21,7 @@ Many of the concepts presented in those tutorials are the same with this slider,
 
 ##Change non-current panels
 * [Squish non-current panels](http://jsfiddle.net/beshur/fFqta/16/) - see [issue #56](https://github.com/chriscoyier/MovingBoxes/issues/56).
-* [Ignore clicked links in non-current panel](http://jsfiddle.net/Mottie/r6yWC/53/) - see [issue #36](https://github.com/chriscoyier/MovingBoxes/issues/36).
+* <del>[Ignore clicked links in non-current panel](http://jsfiddle.net/Mottie/r6yWC/53/) - see [issue #36](https://github.com/chriscoyier/MovingBoxes/issues/36).</del> Fixed in v2.2.3.
 * [Ignore non-current panel clicks to change panels](http://jsfiddle.net/r6yWC/9/) - see [issue #37](https://github.com/chriscoyier/MovingBoxes/issues/37).
 * [Dim non-current panels](http://jsfiddle.net/Mottie/r6yWC/2/) - see [issue #38](https://github.com/chriscoyier/MovingBoxes/issues/38).
 * [Hide text in non-current panels](http://jsfiddle.net/r6yWC/17/) - see [issue #52](https://github.com/chriscoyier/MovingBoxes/issues/52).
