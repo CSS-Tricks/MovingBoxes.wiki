@@ -1,6 +1,19 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Options](https://github.com/chriscoyier/MovingBoxes/wiki/Options) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
-##Version 2.2.3 (1/10/2012)
+### Version 2.2.6 (2/21/2012)
+
+* Clicking on panels to switch will now trigger callbacks. Fix for [issue #66](https://github.com/chriscoyier/MovingBoxes/issues/66).
+
+### Version 2.2.5 (1/13/2012)
+
+* Fixed a problem with multiple initializations.
+* Remove the name attribute from inputs in cloned panels.
+
+### Version 2.2.4 (1/10/2012)
+
+* Fixed a bug introduced in the last update where the last panel would be misaligned when scrolling in the previous direction.
+
+### Version 2.2.3 (1/10/2012)
 
 * Added `initAnimation` option:
   * When `true` (default), MovingBoxes will show the initial animation starting from the first panel and sliding into the current panel (as determined by the hash or `startPanel` option).
@@ -37,7 +50,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
     });
     ```
 
-## Version 2.2.2 (1/3/2012)
+### Version 2.2.2 (1/3/2012)
 
 * Removed the `width` and `panelWidth` options.
   * The width and panel width are now set using css
@@ -63,31 +76,31 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
   * Fixed for [issue #49](https://github.com/chriscoyier/MovingBoxes/issues/49).
 * The `completed` callback will no longer run immediately after initialization. Fix for [issue #57](https://github.com/chriscoyier/MovingBoxes/issues/57).
 
-## Version 2.2.1 (11/10/2011)
+### Version 2.2.1 (11/10/2011)
 * Clicking on panels will now work properly. Fix for [issue #44](https://github.com/chriscoyier/MovingBoxes/issues/44).
 
-## Version 2.2 (11/9/2011)
+### Version 2.2 (11/9/2011)
 * Modified `wrap` option to now behave like an infinite slider
   * When `true`, the first and last MovingBoxes panels are cloned and attached to either end of the slider.
   * When `false`, the panels will stop at either end and the appropriate navigation arrow will get the `disabled` css class applied.
 * Added a basic demo page to make it easier to start out with the base code.
 * Added navigation buttons to the demo pages along with a link to a jsFiddle playground.
 
-## Version 2.1.4 (9/11/2011)
+### Version 2.1.4 (9/11/2011)
 * Added `disabled` option
   * This option contains the css class added to the arrows when the `wrap` option is true.
   * When the `wrap` option is false, the slider rewinds when clicking the arrow, so it still has a function.
 
-## Version 2.1.3 (8/26/2011)
+### Version 2.1.3 (8/26/2011)
 * Fixed a problem where the `currentPanel` class was not being applied to the current panel. Fix for [issue #35](https://github.com/chriscoyier/MovingBoxes/issues/35).
 
-## Version 2.1.2 (8/22/2011)
+### Version 2.1.2 (8/22/2011)
 * Fixed a problem with the arrow buttons not working if the slider starts on any slide but the first - weird that it didn't rear it's ugly head until now... Fix for [issue #34](https://github.com/chriscoyier/MovingBoxes/issues/34).
 
-## Version 2.1.1 (6/13/2011)
+### Version 2.1.1 (6/13/2011)
 * Updated to not animate the panel when the `reducedSize` option is set to `1`. This prevents embeded video from restarting - fix for [issue #31](https://github.com/chriscoyier/MovingBoxes/issues/31).
 
-## Version 2.1 (6/10/2011)
+### Version 2.1 (6/10/2011)
 * The script now prevents changing slides before it completes initialization. Fix for [issue #29](https://github.com/chriscoyier/MovingBoxes/issues/29).
 * Removed element specific resizing:
  * Removed `imageRatio` option. Set the image using a percentage width and it will adjust the height automatically to maintain the image's aspect ratio.
@@ -97,13 +110,13 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Removed `panelType` options as the script now automatically looks for immediate children of the initialized element. You shouldn't even notice a difference.
 * Moved all demo related files into a demo folder.
 
-## Version 2.0.5 (6/9/2011)
+### Version 2.0.5 (6/9/2011)
 * Fixed margins when MovingBoxes gets updated. Fix for [issue #30](https://github.com/chriscoyier/MovingBoxes/issues/30).
 
-## Version 2.0.4 (5/7/2011)
+### Version 2.0.4 (5/7/2011)
 * Fixed hash tags which apparently broke in the last version =/
 
-## Version 2.0.3 (4/22/2011)
+### Version 2.0.3 (4/22/2011)
 * Adjusted width of MovingBoxes internal wrapper to fix issue #24.
 * Restructured the plugin to allow updating MovingBoxes after adding or removing a panel.
  * To use, simply call the plugin a second time without any options: `$('.slider').movingBoxes();`
@@ -118,16 +131,16 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
  * `$('.slider').data('movingBoxes').currentPanel(2, function(){ alert('done!'); });`
  * `$('.slider').movingBoxes(2, function(){ alert('done!'); });`
 
-## Version 2.0.2 (4/8/2011)
+### Version 2.0.2 (4/8/2011)
 * Changed default box shadow to be "inset".
 * Added a separate IE stylesheet for versions < 9. Older IE versions will use a background image to add an inner shadow. It is using a png file, so it may not work properly in all older versions.
 
-## Version 2.0.1 (3/31/2011)
+### Version 2.0.1 (3/31/2011)
 * Added more width to the scroll container. Fix for issue #19.
 * Centered the image... silly css problem. Fix for issue #20.
 * Moving boxes will no longer scroll when using the space bar or arrow keys inside an input, selector or textarea. Fix for issue #22.
 
-## Version 2.0 (3/11/2011)
+### Version 2.0 (3/11/2011)
 * Made all css class name more unique by adding a "mb-" in front. Fix for [issue #15](https://github.com/chriscoyier/MovingBoxes/issues/15).
 * Removed font-size animation, and set percentage font sizes in the css. This reduces the amount of scripting and speeds up the script. CSS comments added to make these changes more clear.
 * Removed `panelTitle` and `panelText` options as these sizes are now controlled as percentages in the CSS.
@@ -175,7 +188,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 
 * Fixed a problem in Opera where the top half of the panel would be out of view.
 
-## Version 1.7.1 (2/27/2011)
+### Version 1.7.1 (2/27/2011)
 * Fixed [issue #13](https://github.com/chriscoyier/MovingBoxes/issues/13). The page no longer scrolls to the MovingBoxes during initialization.
 * Rearranged the events & callbacks to not occur until everything has been initialized.
 * Added a callback to the set method. So you can now do this:
@@ -187,23 +200,23 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
     });
     ```
 
-## Version 1.7 (1/29/2011)
+### Version 1.7 (1/29/2011)
 * Fixed [issue #8](https://github.com/chriscoyier/MovingBoxes/issues#issue/8), sliding glitch error which actually turned out to be a [jQuery error](http://bugs.jquery.com/ticket/7193) to be fixed in jQuery 1.5... but this version completely bypasses this bug by now using scrollLeft instead of left to position the panels.
 * Cleaned up and removed duplicates in the css.
 
-## Version 1.6.3 (11/17/2010)
+### Version 1.6.3 (11/17/2010)
 * Added callbacks and triggered events: `initialized`, `initChange`, `beforeAnimation` and `completed`.
 
-## Version 1.6.2 (11/7/2010)
+### Version 1.6.2 (11/7/2010)
 * Added new "arrows.png" and "arrows.gif" to combine the separate arrow images.
 * Changed the initialization of the MovingBoxes script to not give internal links focus. Without this, MovingBoxes panels not at the top of a page will make the page to scroll down.
 * Fixed active panel problem introduced with the above change :P
 * Removed "leftarrow.png", "rightarrow.png", "leftshadow.png" and "rightshadow.png" images.
 
-## Version 1.6.1 (10/24/2010)
+### Version 1.6.1 (10/24/2010)
 * Added `easing` option which if set to anything other than 'linear' or 'swing' then the easing plugin would be required.
 
-## Version 1.6 (10/22/2010)
+### Version 1.6 (10/22/2010)
 * Added `buildNav` option, which if true will build navigation links which will contain panel numbers by default.
 * Added `navFormatter` option. This is an optional setting which can contain a function that returns a value for each tab index. See formatting navigation link text examples above.
 * Added `tooltipClass` option which will be added to the navigation links, but only if a `navFormatter` function exists. Also note that the title attribute will be empty unless.the link text is hidden using a negative text-indent css class.
@@ -212,11 +225,11 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Added the CSS class `current` to the expanded panel & updated the CSS to change the cursor to a pointer in non-"current" panels.
 * Thanks again to dlopez2000 for suggestions and code samples :)
 
-## Version 1.5.1 (10/15/2010)
+### Version 1.5.1 (10/15/2010)
 * Added `fixedHeight` option, which if true will set the overall slider height to the tallest panel.
 * Adjusted navigation arrow css to use a percentage from top of slider instead of calculating it in the script (removed).
 
-## Version 1.5 (10/13/2010)
+### Version 1.5 (10/13/2010)
 * Added panel height auto-resizing, in case there is extra text inside a panel - thanks dlopez2000!
 * Added `hashTags` option to enable hash tags which works with multiple sliders - thanks dlopez2000!
 * Added `wrap` option for psuedo wrapping of the panel when it reaches the end - making it really wrap like the AnythingSlider would bloat the code way too much.
@@ -226,7 +239,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Fixed IE keyboard navigation.
 * Cleaned up and separated the CSS (demo CSS is in a separate file now).
 
-## Version 1.4 (8/26/2010)
+### Version 1.4 (8/26/2010)
 * Reduced the amount of HTML markup - Internalized with CSS adjustment of elements (e.g. arrow images)
 * Added left and right navigation arrow urls to the options. The images are added as <img> by the script in an attempt to reduce the amount of required HTML markup
 * Removed sizing options (movingDistance, curWidth, curImgWidth, curTitleSize, curParSize).
@@ -235,20 +248,20 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Added panel centering to fix [issue #2](http://github.com/chriscoyier/MovingBoxes/issues#issue/2).
 * Updated the index.html to give examples of different movingBox sizes and image ratios.
 
-## Version 1.3 (6/21/2010)
+### Version 1.3 (6/21/2010)
 * Significant rewrite & conversion to a plugin (based off of http://starter.pixelgraphics.us/)
 * Removed keyboard support, it would look wierd having mulitple panels moving. Maybe someone has a better method?
 * Added method to get/set current displayed panel
 
-## Version 1.2 (2/17/2009)
+### Version 1.2 (2/17/2009)
 * Keyboard support added, arrow keys, spacebar, and enter key
 * Code cleaned up, number of panels and initial widths/sizes are no longer hard coded, so easier to build upon
 * Clicking on non-active left or right panels also triggers animation
 
-## Version 1.1 (2/16/2009) 
+### Version 1.1 (2/16/2009) 
 * Issue with double clicking fixed. Next animation can only start when current animation is complete.
 
-## Version 1.0 (2/16/2009) 
+### Version 1.0 (2/16/2009) 
 * Script released to public
 
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Options](https://github.com/chriscoyier/MovingBoxes/wiki/Options) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)s)
