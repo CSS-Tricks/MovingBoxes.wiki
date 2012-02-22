@@ -1,5 +1,13 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Options](https://github.com/chriscoyier/MovingBoxes/wiki/Options) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
+### Version 2.2.8 (2/22/2012)
+
+* Clicking on side panels should not follow the link. A better fix for [issue #67](https://github.com/chriscoyier/MovingBoxes/issues/67).
+
+### Version 2.2.7 (2/21/2012)
+
+* Clicking on the side panels that are completely wrapped in a link should no longer open that link. Attempt to fix [issue #67](https://github.com/chriscoyier/MovingBoxes/issues/67).
+
 ### Version 2.2.6 (2/21/2012)
 
 * Clicking on panels to switch will now trigger callbacks. Fix for [issue #66](https://github.com/chriscoyier/MovingBoxes/issues/66).
