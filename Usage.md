@@ -99,7 +99,22 @@ $('#slider').movingBoxes({
 $('#slider').movingBoxes({
   buildNav     : true,
   navFormatter : function(index, panel){ return panel.find('h2 span').text(); }
-})
+});
+```
+
+```javascript
+// Example 3 - navFormatter ** functionality added in v2.2.9 **
+$('#slider').movingBoxes({
+  buildNav     : true,
+  navFormatter : function(index, panel){
+    return {
+      'class'  : 'tooltip',
+      'data-x' : 'link to panel ' + index,
+      'title'  : ['Tooltip #1', 'Tooltip #2', 'Tooltip #3' ][index-1],
+      'html'   : '<span>' + i + '</span>'
+    };
+  }
+});
 ```
 
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Options](https://github.com/chriscoyier/MovingBoxes/wiki/Options) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
