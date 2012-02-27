@@ -29,9 +29,9 @@ To get the MovingBoxes plugin object, use either of the following methods (they 
 
 ```javascript
 // get data method
-var mb = $('.slider').data('movingBoxes');
+var mb = $('#slider').data('movingBoxes');
 // get date via function
-var mb = $('.slider').getMovingBoxes();
+var mb = $('#slider').getMovingBoxes();
 ```
 
 With the <code>mb</code> object you can then do any of the following:
@@ -41,7 +41,7 @@ With the <code>mb</code> object you can then do any of the following:
  * Either of the following methods will give the same result:
 
 ```javascript
-var mb = $('.slider').getMovingBoxes();
+var mb = $('#slider').getMovingBoxes();
 // returns # of currently selected/enlarged panel
 var panel = mb.curPanel;
 // or use
@@ -61,7 +61,7 @@ var panel = mb.currentPanel();
 ```javascript
 $('#gotoPanel2').click(function(){
   // scrolls to 2nd panel, then runs callback function
-  $('.slider').movingBoxes(2, function(slider){
+  $('#slider').movingBoxes(2, function(slider){
     alert('done! now on slide #' + slider.curPanel); // callback
   });
 });
@@ -70,8 +70,8 @@ $('#gotoPanel2').click(function(){
 ```javascript
 // or use
 $('#gotoPanel2').click(function(){
-  var mb = $('.slider').getMovingBoxes();
-  mb.currentPanel(2, function(slider){
+  var mb = $('#slider').getMovingBoxes();
+  mb.change(2, function(slider){
     alert('done! now on slide #' + slider.curPanel); // callback
   });
 });
@@ -80,15 +80,15 @@ $('#gotoPanel2').click(function(){
 #### External Controls
 
 ```javascript
-$('.slider').data('movingBoxes').goForward(); // go forward one slide (if possible)
-$('.slider').data('movingBoxes').goBack();    // go back one slide (if possible)
+$('#slider').data('movingBoxes').goForward(); // go forward one slide (if possible)
+$('#slider').data('movingBoxes').goBack();    // go back one slide (if possible)
 ```
 
 # Formatting Navigation Link Text
 
 ```javascript
 // Example 1 - add a bullet as the navigation link
-$('.slider').movingBoxes({
+$('#slider').movingBoxes({
   buildNav     : true,
   navFormatter : function(index, panel){ return "&#9679;"; } // bullet
 })
@@ -96,7 +96,7 @@ $('.slider').movingBoxes({
 
 ```javascript
 // Example 2 - see index.html source (function which gets nav text from span inside the panel header)
-$('.slider').movingBoxes({
+$('#slider').movingBoxes({
   buildNav     : true,
   navFormatter : function(index, panel){ return panel.find('h2 span').text(); }
 })
