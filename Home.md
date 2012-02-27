@@ -28,7 +28,7 @@ Many of the concepts presented in those tutorials are the same with this slider,
 
 ##Navigation
 * [External arrows](http://jsfiddle.net/Mottie/jMXx3/681/)
-* [Inline navigation arrows](http://jsfiddle.net/Mottie/jMXx3/682/) - see [issue #68]
+* [Inline navigation arrows](http://jsfiddle.net/Mottie/jMXx3/683/) - see [issue #68]
 
 ##Other
 * [MovingBoxes Slideshow](http://jsfiddle.net/Mottie/jMXx3/94/).
