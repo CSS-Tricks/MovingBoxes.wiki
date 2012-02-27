@@ -26,6 +26,10 @@ Many of the concepts presented in those tutorials are the same with this slider,
 * [Dim non-current panels](http://jsfiddle.net/Mottie/r6yWC/2/) - see [issue #38](https://github.com/chriscoyier/MovingBoxes/issues/38).
 * [Hide text in non-current panels](http://jsfiddle.net/r6yWC/17/) - see [issue #52](https://github.com/chriscoyier/MovingBoxes/issues/52).
 
+##Navigation
+* [External arrows](http://jsfiddle.net/Mottie/jMXx3/681/)
+* [Inline navigation arrows](http://jsfiddle.net/Mottie/jMXx3/682/) - see [issue #68]
+
 ##Other
 * [MovingBoxes Slideshow](http://jsfiddle.net/Mottie/jMXx3/94/).
 
