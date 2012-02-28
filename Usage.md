@@ -112,7 +112,7 @@ $('#slider').movingBoxes({
       'data-x' : 'link to panel ' + index,
       'title'  : ['Tooltip #1', 'Tooltip #2', 'Tooltip #3' ][index-1],
       'href'   : '#', // don't forget it's a link! without this you don't get pointy finger thingy
-      'html'   : '<span>' + i + '</span>'
+      'html'   : '<span>' + index + '</span>'
     };
   }
 });
