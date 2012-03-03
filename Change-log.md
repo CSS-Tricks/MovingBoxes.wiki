@@ -1,5 +1,57 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Options](https://github.com/chriscoyier/MovingBoxes/wiki/Options) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
+### Version 2.2.13 (3/2/2012)
+
+* Added `stopAnimation` option.
+ * If false, movingBoxes will continue to behave as it always has. Any attempt to navigation using arrows or the navigation panel will be ignored until the animation has completed.
+ * When true, movingBoxes will force the animation to complete immediately, if the user selects the next panel.
+ * This will speed up the animation between panels, but the slider will jump to the next slide instead of smoothly animating.
+ * Setting this to true appears to work nicely when adding [navigation using a mousewheel](http://jsfiddle.net/Mottie/jMXx3/749/).
+
+### Version 2.2.12 (3/2/2012)
+
+* Added callbacks to the `goForward()` and `goBack()` internal functions. Previously only the `change()` function had a callback option. Use it as follows:
+
+    ```javascript
+    var mb = $('#slider').data('movingBoxes');
+
+    // change needs a panel number: mb.change(2, callback);
+
+    // mb.goForward(callback) or mb.goBack(callback)
+    mb.goForward(function(){
+       // do something after MovingBoxes has finished the animation
+    });
+    ```
+
+* Modified the internal `change` function:
+ * Multiple calls to it in rapid succession will no longer break the appearance of the slider.
+ * Changed to make this [mousewheel demo](http://jsfiddle.net/Mottie/jMXx3/744/) would work properly.
+ * In response to [issue #71](https://github.com/chriscoyier/MovingBoxes/issues/71).
+
+### Version 2.2.11 (2/28/2012)
+
+* Fixed cloned panels getting labeled with the "current" class. This will fix [issue #67](https://github.com/chriscoyier/MovingBoxes/issues/67).
+
+### Version 2.2.10 (2/28/2012)
+
+* Fixed navFormatter
+ * I copied the code from AnythingSlider which has its option named "navigationFormatter", not "navFormatter". That'll teach me for not testing!
+ * Fixed the index since it was sending the navFormatter a zero-based index instead of the expected one-based index.
+
+### Version 2.2.9 (2/27/2012)
+
+* Added `preinit` callback/event
+  * This event is triggered after the basic MovingBoxes structure has been established
+  * It occurs before the `initialized` event.
+  * Using this event allow for modifying the struction without any initialization delay.
+  * See [issue #68](https://github.com/chriscoyier/MovingBoxes/issues/68) on how use this event to add inline navigation arrows.
+* Modified the navigationFormatter option:
+  * Navigation links are now wrapped by a span with a class of "mb-links".
+  * The contents within the wrapper are removed and updated every time MovingBoxes gets updated.
+  * The wrapper was added to allow prepending and appending navigation arrows, see [issue #68](https://github.com/chriscoyier/MovingBoxes/issues/68).
+  * You can now apply attributes directly to the navigation link as well as modifying the contents; this allows for adding tooltip titles or other data attributes.
+  * Please refer to the [documentation](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) for more details.
+
 ### Version 2.2.8 (2/22/2012)
 
 * Clicking on side panels should not follow the link. A better fix for [issue #67](https://github.com/chriscoyier/MovingBoxes/issues/67).
