@@ -77,6 +77,22 @@ $('#gotoPanel2').click(function(){
 });
 ```
 
+#### Set panel using element ID or class
+** NOTE: As of version 2.2.14, you can now directly target the element inside the slider
+
+```javascript
+// target id of the panel or any element inside the panel
+$('#slider').getMovingBoxes().change("#myTarget");
+```
+
+```javascript
+// or target class, callback is optional
+$('#slider').getMovingBoxes().change(".banana", function(slider){
+  // callback stuff here
+});
+```
+
+
 #### External Controls
 
 ```javascript
