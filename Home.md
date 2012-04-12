@@ -16,7 +16,7 @@ Many of the concepts presented in those tutorials are the same with this slider,
 ##Overall appearance
 * [Percentage Width](http://jsfiddle.net/Mottie/jMXx3/95/) - see [issue #27](https://github.com/chriscoyier/MovingBoxes/issues/27#issuecomment-3430335).
 * [Sort panels](http://jsfiddle.net/Mottie/qh4Zj/7/) - see [issue #30](https://github.com/chriscoyier/MovingBoxes/issues/30).
-* [Make current panel overlap others](http://jsfiddle.net/Mottie/r6yWC/5/) - requires css3 animation and keyframes; see [issue #48](https://github.com/chriscoyier/MovingBoxes/issues/48).
+* [Make current panel overlap others](http://jsfiddle.net/Mottie/r6yWC/172/) - requires css3 animation and keyframes; see [issue #48](https://github.com/chriscoyier/MovingBoxes/issues/48).
 * [Prevent initial panel scroll](http://jsfiddle.net/Mottie/r6yWC/54/) - see [issue #50](https://github.com/chriscoyier/MovingBoxes/issues/50).
 
 ##Change non-current panels
