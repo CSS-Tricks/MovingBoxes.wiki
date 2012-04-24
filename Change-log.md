@@ -1,5 +1,17 @@
 Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Options](https://github.com/chriscoyier/MovingBoxes/wiki/Options) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
 
+### Version 2.2.15 (4/23/2012)
+
+* The `initAnimation` option should again prevent the initial animation. Fix for [issue #79](https://github.com/chriscoyier/MovingBoxes/issues/79).
+
+### Version 2.2.14 (3/22/2012)
+
+* Modified `hashTags` option and internal change function to now accept jquery id or class selectors:
+  * Call it as follows: `$('#slider').data('movingBoxes').change('#astronaut');`
+  * Link to main demo slide: [http://chriscoyier.github.com/MovingBoxes/index.html#astronaut](index.html#astronaut).
+  * On page load, hash tags will now set the initial slide and ignore the `hashTag` option setting. Previously it would ignore all hash tags if the option was `false`.
+* Animation stops have been modified to now complete the animation instead of jumping to the end. This will smooth out the animation and resolve [issue #73](https://github.com/chriscoyier/MovingBoxes/issues/73).
+
 ### Version 2.2.13 (3/2/2012)
 
 * Added `stopAnimation` option.
