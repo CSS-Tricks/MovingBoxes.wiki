@@ -34,6 +34,7 @@ Many of the concepts presented in those tutorials are the same with this slider,
 
 ##Other
 * [MovingBoxes Slideshow](http://jsfiddle.net/Mottie/jMXx3/94/).
+* [Update external content when the panel changes](http://jsfiddle.net/Mottie/jMXx3/2530/).
 
 # MovingBoxes for WordPress now available! (10/8/2011)
 
