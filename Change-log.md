@@ -1,16 +1,16 @@
-Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Options](https://github.com/chriscoyier/MovingBoxes/wiki/Options) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)
+Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https://github.com/CSS-Tricks/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/CSS-Tricks/MovingBoxes/wiki/Setup) | [Options](https://github.com/CSS-Tricks/MovingBoxes/wiki/Options) | [Usage](https://github.com/CSS-Tricks/MovingBoxes/wiki/Usage) | [Events](https://github.com/CSS-Tricks/MovingBoxes/wiki/Events) | [Change](https://github.com/CSS-Tricks/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/CSS-Tricks/MovingBoxes/wiki/Credits)
 
 ### Version 2.2.15 (4/23/2012)
 
-* The `initAnimation` option should again prevent the initial animation. Fix for [issue #79](https://github.com/chriscoyier/MovingBoxes/issues/79).
+* The `initAnimation` option should again prevent the initial animation. Fix for [issue #79](https://github.com/CSS-Tricks/MovingBoxes/issues/79).
 
 ### Version 2.2.14 (3/22/2012)
 
 * Modified `hashTags` option and internal change function to now accept jquery id or class selectors:
   * Call it as follows: `$('#slider').data('movingBoxes').change('#astronaut');`
-  * Link to main demo slide: [http://chriscoyier.github.com/MovingBoxes/index.html#astronaut](index.html#astronaut).
+  * Link to main demo slide: [http://css-tricks.github.com/MovingBoxes/index.html#astronaut](index.html#astronaut).
   * On page load, hash tags will now set the initial slide and ignore the `hashTag` option setting. Previously it would ignore all hash tags if the option was `false`.
-* Animation stops have been modified to now complete the animation instead of jumping to the end. This will smooth out the animation and resolve [issue #73](https://github.com/chriscoyier/MovingBoxes/issues/73).
+* Animation stops have been modified to now complete the animation instead of jumping to the end. This will smooth out the animation and resolve [issue #73](https://github.com/CSS-Tricks/MovingBoxes/issues/73).
 
 ### Version 2.2.13 (3/2/2012)
 
@@ -38,11 +38,11 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Modified the internal `change` function:
  * Multiple calls to it in rapid succession will no longer break the appearance of the slider.
  * Changed to make this [mousewheel demo](http://jsfiddle.net/Mottie/jMXx3/744/) would work properly.
- * In response to [issue #71](https://github.com/chriscoyier/MovingBoxes/issues/71).
+ * In response to [issue #71](https://github.com/CSS-Tricks/MovingBoxes/issues/71).
 
 ### Version 2.2.11 (2/28/2012)
 
-* Fixed cloned panels getting labeled with the "current" class. This will fix [issue #67](https://github.com/chriscoyier/MovingBoxes/issues/67).
+* Fixed cloned panels getting labeled with the "current" class. This will fix [issue #67](https://github.com/CSS-Tricks/MovingBoxes/issues/67).
 
 ### Version 2.2.10 (2/28/2012)
 
@@ -56,25 +56,25 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
   * This event is triggered after the basic MovingBoxes structure has been established
   * It occurs before the `initialized` event.
   * Using this event allow for modifying the struction without any initialization delay.
-  * See [issue #68](https://github.com/chriscoyier/MovingBoxes/issues/68) on how use this event to add inline navigation arrows.
+  * See [issue #68](https://github.com/CSS-Tricks/MovingBoxes/issues/68) on how use this event to add inline navigation arrows.
 * Modified the navigationFormatter option:
   * Navigation links are now wrapped by a span with a class of "mb-links".
   * The contents within the wrapper are removed and updated every time MovingBoxes gets updated.
-  * The wrapper was added to allow prepending and appending navigation arrows, see [issue #68](https://github.com/chriscoyier/MovingBoxes/issues/68).
+  * The wrapper was added to allow prepending and appending navigation arrows, see [issue #68](https://github.com/CSS-Tricks/MovingBoxes/issues/68).
   * You can now apply attributes directly to the navigation link as well as modifying the contents; this allows for adding tooltip titles or other data attributes.
-  * Please refer to the [documentation](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) for more details.
+  * Please refer to the [documentation](https://github.com/CSS-Tricks/MovingBoxes/wiki/Usage) for more details.
 
 ### Version 2.2.8 (2/22/2012)
 
-* Clicking on side panels should not follow the link. A better fix for [issue #67](https://github.com/chriscoyier/MovingBoxes/issues/67).
+* Clicking on side panels should not follow the link. A better fix for [issue #67](https://github.com/CSS-Tricks/MovingBoxes/issues/67).
 
 ### Version 2.2.7 (2/21/2012)
 
-* Clicking on the side panels that are completely wrapped in a link should no longer open that link. Attempt to fix [issue #67](https://github.com/chriscoyier/MovingBoxes/issues/67).
+* Clicking on the side panels that are completely wrapped in a link should no longer open that link. Attempt to fix [issue #67](https://github.com/CSS-Tricks/MovingBoxes/issues/67).
 
 ### Version 2.2.6 (2/21/2012)
 
-* Clicking on panels to switch will now trigger callbacks. Fix for [issue #66](https://github.com/chriscoyier/MovingBoxes/issues/66).
+* Clicking on panels to switch will now trigger callbacks. Fix for [issue #66](https://github.com/CSS-Tricks/MovingBoxes/issues/66).
 
 ### Version 2.2.5 (1/13/2012)
 
@@ -101,10 +101,10 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
     });
     ```
 
-* Fixed clicking on links in the current panel would go to the next panel. Fix for [issue #60](https://github.com/chriscoyier/MovingBoxes/issues/60).
-* Updated method of plugin initialization to hopefully ensure that the `completed` callback will not fire until after initialization. Update for [issue #57](https://github.com/chriscoyier/MovingBoxes/issues/57).
+* Fixed clicking on links in the current panel would go to the next panel. Fix for [issue #60](https://github.com/CSS-Tricks/MovingBoxes/issues/60).
+* Updated method of plugin initialization to hopefully ensure that the `completed` callback will not fire until after initialization. Update for [issue #57](https://github.com/CSS-Tricks/MovingBoxes/issues/57).
 * Fixed a problem where the navigation was clearing the current panel after using the update method.
-* Hopefully fixed the problems brought up in [issue #49](https://github.com/chriscoyier/MovingBoxes/issues/49). So using this bit of code will allow you to set the MovingBoxes width as a **percentage value**.
+* Hopefully fixed the problems brought up in [issue #49](https://github.com/CSS-Tricks/MovingBoxes/issues/49). So using this bit of code will allow you to set the MovingBoxes width as a **percentage value**.
 
     ```javascript
     $(function(){
@@ -145,11 +145,11 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
   * So, the width still **should not** be set to a percentage, e.g. `width: 100%`, because it will not update when the window resizes.
   * Here is [a demo](http://jsfiddle.net/Mottie/jMXx3/1/) of how to resize the slider on the fly.
   * Please note that the overall width can now be much much wider than the panel, so please **DON'T use the `wrap` option** in this case because it just doesn't look good.
-  * Fixed for [issue #49](https://github.com/chriscoyier/MovingBoxes/issues/49).
-* The `completed` callback will no longer run immediately after initialization. Fix for [issue #57](https://github.com/chriscoyier/MovingBoxes/issues/57).
+  * Fixed for [issue #49](https://github.com/CSS-Tricks/MovingBoxes/issues/49).
+* The `completed` callback will no longer run immediately after initialization. Fix for [issue #57](https://github.com/CSS-Tricks/MovingBoxes/issues/57).
 
 ### Version 2.2.1 (11/10/2011)
-* Clicking on panels will now work properly. Fix for [issue #44](https://github.com/chriscoyier/MovingBoxes/issues/44).
+* Clicking on panels will now work properly. Fix for [issue #44](https://github.com/CSS-Tricks/MovingBoxes/issues/44).
 
 ### Version 2.2 (11/9/2011)
 * Modified `wrap` option to now behave like an infinite slider
@@ -164,16 +164,16 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
   * When the `wrap` option is false, the slider rewinds when clicking the arrow, so it still has a function.
 
 ### Version 2.1.3 (8/26/2011)
-* Fixed a problem where the `currentPanel` class was not being applied to the current panel. Fix for [issue #35](https://github.com/chriscoyier/MovingBoxes/issues/35).
+* Fixed a problem where the `currentPanel` class was not being applied to the current panel. Fix for [issue #35](https://github.com/CSS-Tricks/MovingBoxes/issues/35).
 
 ### Version 2.1.2 (8/22/2011)
-* Fixed a problem with the arrow buttons not working if the slider starts on any slide but the first - weird that it didn't rear it's ugly head until now... Fix for [issue #34](https://github.com/chriscoyier/MovingBoxes/issues/34).
+* Fixed a problem with the arrow buttons not working if the slider starts on any slide but the first - weird that it didn't rear it's ugly head until now... Fix for [issue #34](https://github.com/CSS-Tricks/MovingBoxes/issues/34).
 
 ### Version 2.1.1 (6/13/2011)
-* Updated to not animate the panel when the `reducedSize` option is set to `1`. This prevents embeded video from restarting - fix for [issue #31](https://github.com/chriscoyier/MovingBoxes/issues/31).
+* Updated to not animate the panel when the `reducedSize` option is set to `1`. This prevents embeded video from restarting - fix for [issue #31](https://github.com/CSS-Tricks/MovingBoxes/issues/31).
 
 ### Version 2.1 (6/10/2011)
-* The script now prevents changing slides before it completes initialization. Fix for [issue #29](https://github.com/chriscoyier/MovingBoxes/issues/29).
+* The script now prevents changing slides before it completes initialization. Fix for [issue #29](https://github.com/CSS-Tricks/MovingBoxes/issues/29).
 * Removed element specific resizing:
  * Removed `imageRatio` option. Set the image using a percentage width and it will adjust the height automatically to maintain the image's aspect ratio.
  * In the script, the portion which set the height of images was removed. So now all panel content is set using css percentage values (or "em" for font sizes).
@@ -183,7 +183,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Moved all demo related files into a demo folder.
 
 ### Version 2.0.5 (6/9/2011)
-* Fixed margins when MovingBoxes gets updated. Fix for [issue #30](https://github.com/chriscoyier/MovingBoxes/issues/30).
+* Fixed margins when MovingBoxes gets updated. Fix for [issue #30](https://github.com/CSS-Tricks/MovingBoxes/issues/30).
 
 ### Version 2.0.4 (5/7/2011)
 * Fixed hash tags which apparently broke in the last version =/
@@ -213,7 +213,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Moving boxes will no longer scroll when using the space bar or arrow keys inside an input, selector or textarea. Fix for issue #22.
 
 ### Version 2.0 (3/11/2011)
-* Made all css class name more unique by adding a "mb-" in front. Fix for [issue #15](https://github.com/chriscoyier/MovingBoxes/issues/15).
+* Made all css class name more unique by adding a "mb-" in front. Fix for [issue #15](https://github.com/CSS-Tricks/MovingBoxes/issues/15).
 * Removed font-size animation, and set percentage font sizes in the css. This reduces the amount of scripting and speeds up the script. CSS comments added to make these changes more clear.
 * Removed `panelTitle` and `panelText` options as these sizes are now controlled as percentages in the CSS.
 * Removed `panels` class name from HTML markup. It is now `mb-panels` and automatically added by the script.
@@ -261,7 +261,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Fixed a problem in Opera where the top half of the panel would be out of view.
 
 ### Version 1.7.1 (2/27/2011)
-* Fixed [issue #13](https://github.com/chriscoyier/MovingBoxes/issues/13). The page no longer scrolls to the MovingBoxes during initialization.
+* Fixed [issue #13](https://github.com/CSS-Tricks/MovingBoxes/issues/13). The page no longer scrolls to the MovingBoxes during initialization.
 * Rearranged the events & callbacks to not occur until everything has been initialized.
 * Added a callback to the set method. So you can now do this:
 
@@ -273,7 +273,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
     ```
 
 ### Version 1.7 (1/29/2011)
-* Fixed [issue #8](https://github.com/chriscoyier/MovingBoxes/issues#issue/8), sliding glitch error which actually turned out to be a [jQuery error](http://bugs.jquery.com/ticket/7193) to be fixed in jQuery 1.5... but this version completely bypasses this bug by now using scrollLeft instead of left to position the panels.
+* Fixed [issue #8](https://github.com/CSS-Tricks/MovingBoxes/issues#issue/8), sliding glitch error which actually turned out to be a [jQuery error](http://bugs.jquery.com/ticket/7193) to be fixed in jQuery 1.5... but this version completely bypasses this bug by now using scrollLeft instead of left to position the panels.
 * Cleaned up and removed duplicates in the css.
 
 ### Version 1.6.3 (11/17/2010)
@@ -317,7 +317,7 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 * Removed sizing options (movingDistance, curWidth, curImgWidth, curTitleSize, curParSize).
 * Added options to set overall width (width), panelWidth (50% of overall width), reducedSize (80% of currently displayed panel), imageRation (4:3 ratio to resize images to properly fit the panel).
 * Added keyboard support for multiple sliders (added back arrow keys and spacebar; but not the enter key as it will follow the external links)
-* Added panel centering to fix [issue #2](http://github.com/chriscoyier/MovingBoxes/issues#issue/2).
+* Added panel centering to fix [issue #2](http://github.com/CSS-Tricks/MovingBoxes/issues#issue/2).
 * Updated the index.html to give examples of different movingBox sizes and image ratios.
 
 ### Version 1.3 (6/21/2010)
@@ -336,4 +336,4 @@ Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](http
 ### Version 1.0 (2/16/2009) 
 * Script released to public
 
-Wiki Pages: [Home](https://github.com/chriscoyier/MovingBoxes/wiki) | [FAQ](https://github.com/chriscoyier/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/chriscoyier/MovingBoxes/wiki/Setup) | [Options](https://github.com/chriscoyier/MovingBoxes/wiki/Options) | [Usage](https://github.com/chriscoyier/MovingBoxes/wiki/Usage) | [Events](https://github.com/chriscoyier/MovingBoxes/wiki/Events) | [Change](https://github.com/chriscoyier/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/chriscoyier/MovingBoxes/wiki/Credits)s)
+Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https://github.com/CSS-Tricks/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/CSS-Tricks/MovingBoxes/wiki/Setup) | [Options](https://github.com/CSS-Tricks/MovingBoxes/wiki/Options) | [Usage](https://github.com/CSS-Tricks/MovingBoxes/wiki/Usage) | [Events](https://github.com/CSS-Tricks/MovingBoxes/wiki/Events) | [Change](https://github.com/CSS-Tricks/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/CSS-Tricks/MovingBoxes/wiki/Credits)s)
