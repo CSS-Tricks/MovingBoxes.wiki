@@ -10,13 +10,16 @@ $('.slider').movingBoxes({
   fixedHeight  : false,     // if true, slider height set to max panel height; if false, slider height will auto adjust.
 
   // Behaviour
-  speed        : 500,       // animation time in milliseconds
   initAnimation: true,      // if true, MovingBoxes will initialize, then animate into the starting slide (if not the first slide)
   hashTags     : true,      // if true, hash tags are enabled
   wrap         : false,     // if true, the panel will "wrap" (now loops in v2.2, or appears as if there are infinite panels)
   buildNav     : false,     // if true, navigation links will be added
   navFormatter : null,      // function which returns the navigation text for each panel
   easing       : 'swing',   // anything other than "linear" or "swing" requires the easing plugin
+
+  // Times
+  speed              : 500, // animation time in milliseconds
+  delayBeforeAnimate : 0,   // time to delay in milliseconds before MovingBoxes animates to the selected panel
 
   // Selectors & classes
   currentPanel : 'current', // current panel class
