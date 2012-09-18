@@ -1,5 +1,33 @@
 Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https://github.com/CSS-Tricks/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/CSS-Tricks/MovingBoxes/wiki/Setup) | [Options](https://github.com/CSS-Tricks/MovingBoxes/wiki/Options) | [Usage](https://github.com/CSS-Tricks/MovingBoxes/wiki/Usage) | [Events](https://github.com/CSS-Tricks/MovingBoxes/wiki/Events) | [Change](https://github.com/CSS-Tricks/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/CSS-Tricks/MovingBoxes/wiki/Credits)
 
+### Version 2.3 (9/18/2012)
+
+* Added a method to check when all images have loaded, then reevaluate the height of each panel.
+  * The plugin that was incorporated is called [imagesLoaded](https://github.com/Mottie/imagesLoaded).
+  * This entailed rewritting and fixing the plugin initialization function ([issue #92](https://github.com/CSS-Tricks/MovingBoxes/issues/92) and initAnimation problems ([issue #79](https://github.com/CSS-Tricks/MovingBoxes/issues/79)).
+  * I hope this also includes fixing whatever is going on in [issue #62](https://github.com/CSS-Tricks/MovingBoxes/issues/62).
+* Added a `delayBeforeAnimate` option:
+  * The `beforeAnimation` event will be fired, then the animation will be delayed by the value in `delayBeforeAnimate` in milliseconds.
+  * See [issue #80](https://github.com/CSS-Tricks/MovingBoxes/issues/80) on how this could be useful :). Thanks to [Alfazo](https://github.com/Alfazo) for the suggestion.
+* Modified the layout so that the UL now gets the margin to center the panels within the frame instead of the first LI. This fixes the animation jump seen when switching from the second to first panel.
+* Removed byte order mark (BOM) from the js files. Fix for [issue #94](https://github.com/CSS-Tricks/MovingBoxes/issues/94).
+
+### Version 2.2.16 (8/17/2012)
+
+* Added new styling to the demo pages (Chris)
+* Updated to jQuery v1.8
+* Included padding and margins in the panel position calculation to better center them.
+
+### Moved repo to CSS-Tricks (8/15/2012)
+
+* Sorry for the inconvience, but we've moved the MovingBoxes repository from chriscoyier's account over to the CSS-Tricks organization's account.
+* Changed all links to point to the correct repository.
+* If you run into a jsFiddle demo that doesn't work, just update the resources links; but please don't link directly to these files from your site, use these files for demo purposes only.
+
+    http://css-tricks.github.com/MovingBoxes/css/movingboxes.css
+
+    http://css-tricks.github.com/MovingBoxes/js/jquery.movingboxes.js
+
 ### Version 2.2.15 (4/23/2012)
 
 * The `initAnimation` option should again prevent the initial animation. Fix for [issue #79](https://github.com/CSS-Tricks/MovingBoxes/issues/79).
