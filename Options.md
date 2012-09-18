@@ -17,10 +17,6 @@ Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https
 
 # Behaviour
 
-## speed (500)
-* Sets the animation time, in milliseconds, to switch between panels.
-* This value must be a number and reasonably fast.
-
 ## initAnimation (true)
 * If true, MovingBoxes will start from the first panel and animate to the starting panel (or panel set by the hash).
 * If false, MovingBoxes will initialize with the starting or hash set panel visible.
@@ -98,6 +94,16 @@ Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https
 * This class is added to the navigation arrows:
   * The left arrow gets this class when on first panel
   * The right arrow gets this class when on last panel.
+
+# Times
+
+## speed (500)
+* Sets the animation time, in milliseconds, to switch between panels.
+* This value must be a number and reasonably fast.
+
+## delayBeforeAnimate (0)
+* Sets the time to delay in milliseconds before MovingBoxes animates to the selected panel.
+* This option is useful if you want to animate something else before bringing the selected panel into view.
 
 # Callbacks
 * See the [[Events]] documentation for more details.
