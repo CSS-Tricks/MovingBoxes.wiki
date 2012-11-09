@@ -31,6 +31,7 @@ Many of the concepts presented in those tutorials are the same with this slider,
 * [Inline navigation arrows](http://jsfiddle.net/Mottie/jMXx3/683/) - see [issue #68](https://github.com/CSS-Tricks/MovingBoxes/issues/68)
 * [Mousewheel](http://jsfiddle.net/Mottie/jMXx3/751/) - see [issue #71](https://github.com/CSS-Tricks/MovingBoxes/issues/71)
 * [Custom hash tags](http://jsfiddle.net/Mottie/jMXx3/1401/show/#yin) - target the h2 tag id in each panel and updates the URL, but the ID is replaced so the page won't jump when changing panels - ([main demo](http://jsfiddle.net/Mottie/jMXx3/1401))
+* [Adding swipe support](http://jsfiddle.net/acV4n/552/) - see [issue #101](https://github.com/CSS-Tricks/MovingBoxes/issues/101) for more details.
 
 ##Other
 * [MovingBoxes Slideshow](http://jsfiddle.net/Mottie/jMXx3/94/).
