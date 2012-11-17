@@ -1,4 +1,4 @@
-Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https://github.com/CSS-Tricks/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/CSS-Tricks/MovingBoxes/wiki/Setup) | [Options](https://github.com/CSS-Tricks/MovingBoxes/wiki/Options) | [Usage](https://github.com/CSS-Tricks/MovingBoxes/wiki/Usage) | [Events](https://github.com/CSS-Tricks/MovingBoxes/wiki/Events) | [Change](https://github.com/CSS-Tricks/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/CSS-Tricks/MovingBoxes/wiki/Credits)
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] | [[Usage]] | [[Events]] | [Change](Change-Log) | [[Credits]]
 
 # Default Options
 
@@ -11,6 +11,7 @@ $('.slider').movingBoxes({
 
   // Behaviour
   initAnimation: true,      // if true, MovingBoxes will initialize, then animate into the starting slide (if not the first slide)
+  stopAnimation: false,     // if true, movingBoxes will force the animation to complete immediately, if the user selects the next panel
   hashTags     : true,      // if true, hash tags are enabled
   wrap         : false,     // if true, the panel will "wrap" (now loops in v2.2, or appears as if there are infinite panels)
   buildNav     : false,     // if true, navigation links will be added
@@ -27,6 +28,7 @@ $('.slider').movingBoxes({
   disabled     : 'disabled',// class added to arrows that are disabled (left arrow when on first panel, right arrow on last panel)
 
   // Callbacks
+  preinit         : null,   // callback after the basic MovingBoxes structure has been built; before "initialized"
   initialized     : null,   // callback when MovingBoxes has completed initialization
   initChange      : null,   // callback upon change panel initialization
   beforeAnimation : null,   // callback before any animation occurs
@@ -42,7 +44,8 @@ $('.slider').movingBoxes({
 
 # Setup
 
-Add the following inside the `<head></head>`. Note: MovingBoxes requires a minimum of *jQuery 1.4.2* to work properly.
+* Add the following inside the `<head></head>`.
+* Note: MovingBoxes requires a minimum of *jQuery 1.4.2* to work properly.
 
 ```html
 <!-- Required CSS -->
@@ -72,6 +75,8 @@ $(function(){
 ```
 
 ## Example HTML
+
+* See the [[Usage]] page on how to set up the css to make internal element resize, or not resize.
 
 #### Using DIVs
 
@@ -118,4 +123,4 @@ $(function(){
 Thanks to [Craftyhub](https://github.com/craftyhub) for creating a Wordpress plugin for MovingBoxes. Get [it here] (http://wordpress.org/extend/plugins/movingboxes-wp/) or search for 'movingboxes' in your 'Install Plugins' page of your site admin section.
 
 ***
-Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https://github.com/CSS-Tricks/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/CSS-Tricks/MovingBoxes/wiki/Setup) | [Options](https://github.com/CSS-Tricks/MovingBoxes/wiki/Options) | [Usage](https://github.com/CSS-Tricks/MovingBoxes/wiki/Usage) | [Events](https://github.com/CSS-Tricks/MovingBoxes/wiki/Events) | [Change](https://github.com/CSS-Tricks/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/CSS-Tricks/MovingBoxes/wiki/Credits)
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] | [[Usage]] | [[Events]] | [Change](Change-Log) | [[Credits]]

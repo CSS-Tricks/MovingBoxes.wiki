@@ -1,4 +1,33 @@
-Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https://github.com/CSS-Tricks/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/CSS-Tricks/MovingBoxes/wiki/Setup) | [Options](https://github.com/CSS-Tricks/MovingBoxes/wiki/Options) | [Usage](https://github.com/CSS-Tricks/MovingBoxes/wiki/Usage) | [Events](https://github.com/CSS-Tricks/MovingBoxes/wiki/Events) | [Change](https://github.com/CSS-Tricks/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/CSS-Tricks/MovingBoxes/wiki/Credits)
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] | [[Usage]] | [[Events]] | [Change](Change-Log) | [[Credits]]
+
+### Version 2.3.2 (11/17/2012)
+
+* Updated the API used to change panels. It will now accept a jQuery object of the panel or an element anywhere inside panel:
+    ```javascript
+    // go to panel 3
+    var lnk3 = $('.link3'); // link inside panel 3
+    $('#boxes').movingBoxes(lnk3, function(api){
+      alert('Now on panel #' + api.curPanel);
+    });
+    ```
+    You can also call the api directly
+    ```javascript
+    // go to panel 3
+    var api = $('#boxes').data('movingBoxes'), // movingboxes object (api)
+        lnk3 = $('.link3'); // link inside panel 3
+    api.change(lnk3, function(api){
+        alert('Now on panel #' + api.curPanel);
+    });
+    ```
+* Fixed the issue with the first panel not positioning correctly when the hash is not set.
+* Fixed issues with dealing with only one panel:
+  * MovingBoxes with one or less panels will now properly hide the navigation arrows.
+  * Starting with two panels and the first slide selected, when the second one was removed, the first panel would not resize. It does now!
+* Fixed an issue that occurred when the indicated hash panel didn't exist - the first cloned slide used to display instead.
+
+### Version 2.3.1 (10/9/2012)
+
+* MovingBoxes will no longer start on the first cloned panel when the `wrap` option is set to `true`. Fixes [issue #97](https://github.com/CSS-Tricks/MovingBoxes/issues/97).
 
 ### Version 2.3 (9/18/2012)
 
@@ -364,4 +393,4 @@ Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https
 ### Version 1.0 (2/16/2009) 
 * Script released to public
 
-Wiki Pages: [Home](https://github.com/CSS-Tricks/MovingBoxes/wiki) | [FAQ](https://github.com/CSS-Tricks/MovingBoxes/wiki/FAQ) | [Setup](https://github.com/CSS-Tricks/MovingBoxes/wiki/Setup) | [Options](https://github.com/CSS-Tricks/MovingBoxes/wiki/Options) | [Usage](https://github.com/CSS-Tricks/MovingBoxes/wiki/Usage) | [Events](https://github.com/CSS-Tricks/MovingBoxes/wiki/Events) | [Change](https://github.com/CSS-Tricks/MovingBoxes/wiki/Change-Log) | [Credits](https://github.com/CSS-Tricks/MovingBoxes/wiki/Credits)s)
+Wiki Pages: [[Home]] | [[FAQ]] | [[Setup]] | [[Options]] | [[Usage]] | [[Events]] | [Change](Change-Log) | [[Credits]]
