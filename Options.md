@@ -5,12 +5,12 @@ Sections: <a href="#appearance">Appearance</a> | <a href="#behaviour">Behaviour<
 ## <a name="appearance">Appearance</a>
 
 ### <a name="startpanel">startPanel</a>
-
 * Set the starting panel.
 * If `hashTags` option is `true` and a hash tag is present in the URL, it will override this value.
 * This value can be a number (`1` or `"1"`)
 * This value can be a jQuery selector (`"#box2"` or `"a.internal-link"`) or jQuery object (`$("#box2")`) which can target any element within the panel.
 * Default value is `1`.
+* NOTE: this is not a zero based index value. (So the first element is 1 not 0)
 
 ### <a name="reducedsize">reducedSize</a>
 
