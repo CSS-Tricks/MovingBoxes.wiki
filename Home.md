@@ -38,7 +38,7 @@ Many of the concepts presented in those tutorials are the same with this slider,
 
 ## Other
 
-* [MovingBoxes Slideshow](http://jsfiddle.net/Mottie/jMXx3/94/).
+* [MovingBoxes Slideshow](http://jsfiddle.net/jMXx3/2885/).
 
 # MovingBoxes for WordPress now available! (10/8/2011)
 
