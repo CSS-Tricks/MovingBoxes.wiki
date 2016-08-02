@@ -168,7 +168,7 @@ Sections: <a href="#appearance">Appearance</a> | <a href="#behaviour">Behaviour<
 
 ### width
 * Set the overall width of movingBoxes (not including navigation arrows)
-* This width must be set as pixels and not a percentage, but to make MovingBoxes a percentage of window width, see [this demo](http://jsfiddle.net/Mottie/jMXx3/95/).
+* This width must be set as pixels and not a percentage, but to make MovingBoxes a percentage of window width, see [this demo](http://jsfiddle.net/Mottie/jMXx3/3405/).
 
 ### panelWidth
 * This option will accept both fractions and pixel widths:
